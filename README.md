@@ -5,7 +5,7 @@
 > [!NOTE]
 > We were able to cobble together a local agent setup that addresses most of
 > Cutout's needs for now. It's far from perfect, though. See
-> [`.temp-setup`](./.temp-setup).
+> [`.stopgap`](./.stopgap).
 
 # `@cutout/agent`
 
@@ -13,7 +13,6 @@
 > This is an experimental Apple Silicon-only agent. Run at your own discretion.
 
 ```sh
-deno task setup
 deno run -P @cutout/agent
 ```
 

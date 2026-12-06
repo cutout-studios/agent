@@ -25,25 +25,6 @@
   },
   "models.base_models_cache": true,
   "tool_server.connections": [],
-  "terminal_server.connections": [
-    {
-      "id": "8461acb0-b8d2-40da-ac5c-b3d246b31762",
-      "name": "Disk",
-      "enabled": true,
-      "url": "http://localhost:8082",
-      "path": "/openapi.json",
-      "key": "CYTtntJ/h7KQHt6X4ft/P3ekxpyLl3cJoaazJHiJ3S8=",
-      "auth_type": "bearer",
-      "forward_cookies": false,
-      "config": {
-        "access_grants": [],
-        "working_directory_context": true,
-        "user_shell_tools": "auto"
-      },
-      "server_type": null,
-      "policy_id": null
-    }
-  ],
   "code_execution.enable": false,
   "code_execution.engine": "pyodide",
   "code_execution.jupyter.url": "",
@@ -438,8 +419,6 @@
   "comments.enable": false,
   "notifications.enable": true,
   "users.enable_status": true,
-  "evaluation.arena.enable": false,
-  "evaluation.arena.models": [],
   "webhook_url": "",
   "ui.enable_community_sharing": true,
   "ui.enable_message_rating": true,
@@ -452,8 +431,8 @@
   "task.model.params": {},
   "chat.context_compaction.model": "",
   "chat.context_compaction.enable": true,
-  "chat.context_compaction.token_threshold": 64000,
-  "chat.context_compaction.token_cap": 12800,
+  "chat.context_compaction.token_threshold": 100000,
+  "chat.context_compaction.token_cap": 64000,
   "chat.context_compaction.retention_percentage": 40,
   "chat.context_compaction.prompt_template": "",
   "chat.tool_permissions.enable": false,
@@ -517,6 +496,37 @@
   "ldap.group.enable_management": false,
   "ldap.group.enable_creation": false,
   "ldap.server.attribute_for_groups": "memberOf",
+  "machines.connections": [
+    {
+      "id": "8461acb0-b8d2-40da-ac5c-b3d246b31762",
+      "name": "Code",
+      "enabled": true,
+      "url": "http://localhost:8082",
+      "path": "/openapi.json",
+      "key": "${TERMINAL_PASSWORD}",
+      "auth_type": "bearer",
+      "forward_cookies": false,
+      "config": {
+        "access_grants": [],
+        "working_directory_context": true,
+        "user_shell_tools": "auto"
+      },
+      "server_type": null,
+      "policy_id": null
+    }
+  ],
+  "tools.output_max_chars": null,
+  "rag.full_text_threshold_type": "",
+  "image_generation.default_model": "",
+  "images.edit.default_model": "",
+  "video_generation.enable": false,
+  "video_generation.default_model": "",
+  "automations.webhooks.enable": true,
+  "automations.max_concurrent": null,
+  "router.models": [],
+  "chat.visualizations.prompt_template": "",
+  "chat.tool_search.list_tools": true,
+  "images.connections": [],
   "oauth.client.timeout": "",
   "oauth.enable": true,
   "oauth.enable_signup": false,
